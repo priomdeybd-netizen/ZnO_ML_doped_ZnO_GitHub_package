@@ -1,0 +1,55 @@
+dopant,x,Eg_exp_eV,Eg_undoped_same_paper_eV,method,DOI,form,confidence,notes,Eg_pred,err
+Mn,0.05,3.25,,"Tauc plot, direct gap (UV-Vis)",10.1038/s41598-023-35456-2,nanoparticles (co-precipitation),high,Sci Rep 2023; nominal x; undoped gap not given explicitly (abstract: 3.3 to 2.75 eV),2.701,-0.549
+Mn,0.1,3.12,,"Tauc plot, direct gap (UV-Vis)",10.1038/s41598-023-35456-2,nanoparticles (co-precipitation),high,Sci Rep 2023; nominal x; undoped gap not given explicitly (abstract: 3.3 to 2.75 eV),2.652,-0.468
+Mn,0.15,3.0,,"Tauc plot, direct gap (UV-Vis)",10.1038/s41598-023-35456-2,nanoparticles (co-precipitation),high,Sci Rep 2023; nominal x; undoped gap not given explicitly (abstract: 3.3 to 2.75 eV),2.777,-0.223
+Mn,0.2,2.75,,"Tauc plot, direct gap (UV-Vis)",10.1038/s41598-023-35456-2,nanoparticles (co-precipitation),high,Sci Rep 2023; nominal x; undoped gap not given explicitly (abstract: 3.3 to 2.75 eV),2.794,0.044
+Mn,0.01,3.06,3.27,Tauc-type (alpha*h*nu)^2 from transmittance,arXiv:0709.3901,thin films (dip coating),medium,"preprint, no DOI given; nominal mol%",2.769,-0.291
+Mn,0.02,2.9,3.27,Tauc-type (alpha*h*nu)^2 from transmittance,arXiv:0709.3901,thin films (dip coating),medium,"preprint, no DOI given; nominal mol%",2.742,-0.158
+Mn,0.03,2.78,3.27,Tauc-type (alpha*h*nu)^2 from transmittance,arXiv:0709.3901,thin films (dip coating),medium,"preprint, no DOI given; nominal mol%",2.67,-0.11
+Co,0.01,3.2,3.4,"Tauc plot, direct gap (UV-Vis)",10.1371/journal.pone.0287322,nanoparticles (co-precipitation),high,PLOS ONE 2023; x units (at.% vs mol%) not stated,2.835,-0.365
+Co,0.03,3.09,3.4,"Tauc plot, direct gap (UV-Vis)",10.1371/journal.pone.0287322,nanoparticles (co-precipitation),high,PLOS ONE 2023; x units (at.% vs mol%) not stated,2.773,-0.317
+Co,0.05,2.9,3.4,"Tauc plot, direct gap (UV-Vis)",10.1371/journal.pone.0287322,nanoparticles (co-precipitation),high,PLOS ONE 2023; x units (at.% vs mol%) not stated,2.753,-0.147
+Co,0.07,2.7,3.4,"Tauc plot, direct gap (UV-Vis)",10.1371/journal.pone.0287322,nanoparticles (co-precipitation),high,PLOS ONE 2023; x units (at.% vs mol%) not stated,2.727,0.027
+Co,0.05,3.35,3.3,"Tauc plot, direct gap (UV-Vis)",10.1007/s40094-016-0221-0,nanoparticles (co-precipitation),medium,x from precursor ratio 0.005 M Co : 0.095 M Zn; EDAX 3.83 %; gap INCREASES (counter-trend),2.753,-0.597
+Ni,0.01,3.05,3.1,"Tauc plot, direct gap (UV-Vis)",10.1038/s41598-021-91439-1,nanopowder (sol-gel),high,Sci Rep 2021; mol%; non-monotonic,2.937,-0.113
+Ni,0.03,2.95,3.1,"Tauc plot, direct gap (UV-Vis)",10.1038/s41598-021-91439-1,nanopowder (sol-gel),high,Sci Rep 2021; mol%; non-monotonic,2.881,-0.069
+Ni,0.05,3.0,3.1,"Tauc plot, direct gap (UV-Vis)",10.1038/s41598-021-91439-1,nanopowder (sol-gel),high,Sci Rep 2021; mol%; non-monotonic,2.879,-0.121
+Ni,0.01,3.18,3.2,"Tauc plot, direct gap (UV-Vis)",10.1016/j.heliyon.2020.e03588,thin films (spray pyrolysis),high,Heliyon 2020; nominal mol%,2.937,-0.243
+Ni,0.02,3.16,3.2,"Tauc plot, direct gap (UV-Vis)",10.1016/j.heliyon.2020.e03588,thin films (spray pyrolysis),high,Heliyon 2020; nominal mol%,2.917,-0.243
+Ni,0.04,3.14,3.2,"Tauc plot, direct gap (UV-Vis)",10.1016/j.heliyon.2020.e03588,thin films (spray pyrolysis),high,Heliyon 2020; nominal mol%,2.888,-0.252
+Ni,0.06,3.13,3.2,"Tauc plot, direct gap (UV-Vis)",10.1016/j.heliyon.2020.e03588,thin films (spray pyrolysis),high,Heliyon 2020; nominal mol%,2.858,-0.272
+Ni,0.05,3.44,,"Tauc plot, direct gap (UV-Vis)",10.1039/d2ra00452f,nanoparticles (co-precipitation),medium,RSC Adv 2022; EDX Ni/Zn 5.01 %; no undoped measured in paper (bulk 3.37 cited),2.879,-0.561
+Cu,0.05,3.28,3.32,UV-Vis absorption spectra (method not stated),10.1039/d2ra07204a,nanoparticles (solvothermal),medium,RSC Adv 2023; mol%; reported as lowest value in series,3.02,-0.26
+Cu,0.02,3.22,3.24,"Kubelka-Munk + Tauc, direct gap (diffuse reflectance)",10.1039/d0na00499e,nanoparticles (sol-gel),medium,Nanoscale Adv 2020; only undoped and x=0.02 stated in text; CuO secondary phase at x>=0.03,3.066,-0.154
+Cu,0.02,2.96,,UV-Vis (method not stated),10.1007/s10854-022-09713-5,nanoparticles,low,J Mater Sci Mater Electron 2023; no undoped value or method given,3.066,0.106
+Fe,0.05,2.9,,Tauc (direct/indirect not stated),10.3390/ma16072676,nanoparticles (sol-gel combustion),low,Materials 2023; undoped value ambiguous (text gives range 3.12 to 2.9 eV),2.676,-0.224
+Fe,0.01,3.459,3.456,Tauc relation (direct/indirect not stated),10.1007/s42452-020-03519-y,nanoparticles (hydrothermal),high,SN Appl Sci 2020; gap INCREASES slightly (counter-trend),2.76,-0.699
+Fe,0.02,3.464,3.456,Tauc relation (direct/indirect not stated),10.1007/s42452-020-03519-y,nanoparticles (hydrothermal),high,SN Appl Sci 2020; gap INCREASES slightly (counter-trend),2.741,-0.723
+Fe,0.03,3.478,3.456,Tauc relation (direct/indirect not stated),10.1007/s42452-020-03519-y,nanoparticles (hydrothermal),high,SN Appl Sci 2020; gap INCREASES slightly (counter-trend),2.692,-0.786
+Fe,0.04,3.5,3.456,Tauc relation (direct/indirect not stated),10.1007/s42452-020-03519-y,nanoparticles (hydrothermal),high,SN Appl Sci 2020; gap INCREASES slightly (counter-trend),2.687,-0.813
+Fe,0.05,3.516,3.456,Tauc relation (direct/indirect not stated),10.1007/s42452-020-03519-y,nanoparticles (hydrothermal),high,SN Appl Sci 2020; gap INCREASES slightly (counter-trend),2.676,-0.84
+Cr,0.03,3.11,3.06,"Tauc plot, (alpha*h*nu)^2",10.1007/s13204-014-0394-2,nanoparticles (sol-gel),low,Appl Nanosci; text assigns values to samples ambiguously ('0.05 %' label); verify against Table/figure,2.632,-0.478
+Cr,0.05,3.03,3.06,"Tauc plot, (alpha*h*nu)^2",10.1007/s13204-014-0394-2,nanoparticles (sol-gel),low,Appl Nanosci; text assigns values to samples ambiguously ('0.05 %' label); verify against Table/figure,2.638,-0.392
+Cr,0.05,3.292,3.305,"Kubelka-Munk + Tauc, direct gap (diffuse reflectance)",arXiv:2111.07264,nanoparticles (solution combustion),medium,values from abstract; preprint DOI not given,2.638,-0.654
+V,0.02,3.21,3.25,"Kubelka-Munk + Tauc, direct gap (diffuse reflectance)",10.3390/ma12050821,nanoparticles (microemulsion),high,Materials 2019; x units not stated,2.635,-0.575
+V,0.04,3.16,3.25,"Kubelka-Munk + Tauc, direct gap (diffuse reflectance)",10.3390/ma12050821,nanoparticles (microemulsion),high,Materials 2019; x units not stated,2.637,-0.523
+V,0.06,3.14,3.25,"Kubelka-Munk + Tauc, direct gap (diffuse reflectance)",10.3390/ma12050821,nanoparticles (microemulsion),high,Materials 2019; x units not stated,2.679,-0.461
+V,0.08,3.1,3.25,"Kubelka-Munk + Tauc, direct gap (diffuse reflectance)",10.3390/ma12050821,nanoparticles (microemulsion),high,Materials 2019; x units not stated,2.646,-0.454
+V,0.1,2.92,3.25,"Kubelka-Munk + Tauc, direct gap (diffuse reflectance)",10.3390/ma12050821,nanoparticles (microemulsion),high,Materials 2019; x units not stated,2.66,-0.26
+Ti,0.01,3.185,3.224,"Kubelka-Munk + Tauc, direct gap",10.1039/d5ra08953k,"powders (solid state, 900 C)",medium,"RSC Adv 2026; composite (1-x)ZnO:xTiO2, Ti may not be substitutional; DOI built from RSC article ID; verify",2.895,-0.29
+Ti,0.02,3.199,3.224,"Kubelka-Munk + Tauc, direct gap",10.1039/d5ra08953k,"powders (solid state, 900 C)",medium,"RSC Adv 2026; composite (1-x)ZnO:xTiO2, Ti may not be substitutional; DOI built from RSC article ID; verify",2.87,-0.329
+Ti,0.03,3.191,3.224,"Kubelka-Munk + Tauc, direct gap",10.1039/d5ra08953k,"powders (solid state, 900 C)",medium,"RSC Adv 2026; composite (1-x)ZnO:xTiO2, Ti may not be substitutional; DOI built from RSC article ID; verify",2.852,-0.339
+Ti,0.05,3.196,3.224,"Kubelka-Munk + Tauc, direct gap",10.1039/d5ra08953k,"powders (solid state, 900 C)",medium,"RSC Adv 2026; composite (1-x)ZnO:xTiO2, Ti may not be substitutional; DOI built from RSC article ID; verify",2.868,-0.328
+Ti,0.1,3.222,3.224,"Kubelka-Munk + Tauc, direct gap",10.1039/d5ra08953k,"powders (solid state, 900 C)",medium,"RSC Adv 2026; composite (1-x)ZnO:xTiO2, Ti may not be substitutional; DOI built from RSC article ID; verify",2.857,-0.365
+Ti,0.15,3.224,3.224,"Kubelka-Munk + Tauc, direct gap",10.1039/d5ra08953k,"powders (solid state, 900 C)",medium,"RSC Adv 2026; composite (1-x)ZnO:xTiO2, Ti may not be substitutional; DOI built from RSC article ID; verify",2.845,-0.379
+Mg,0.01,3.29,3.301,"Tauc plot, direct gap (UV-Vis)",10.1007/s10854-023-09999-z,thin films (sol-gel dip coating),high,J Mater Sci Mater Electron 2023; gap DEcreases at x<=0.04 (high-x alloys widen),3.372,0.082
+Mg,0.02,3.28,3.301,"Tauc plot, direct gap (UV-Vis)",10.1007/s10854-023-09999-z,thin films (sol-gel dip coating),high,J Mater Sci Mater Electron 2023; gap DEcreases at x<=0.04 (high-x alloys widen),3.354,0.074
+Mg,0.03,3.265,3.301,"Tauc plot, direct gap (UV-Vis)",10.1007/s10854-023-09999-z,thin films (sol-gel dip coating),high,J Mater Sci Mater Electron 2023; gap DEcreases at x<=0.04 (high-x alloys widen),3.341,0.076
+Mg,0.04,3.261,3.301,"Tauc plot, direct gap (UV-Vis)",10.1007/s10854-023-09999-z,thin films (sol-gel dip coating),high,J Mater Sci Mater Electron 2023; gap DEcreases at x<=0.04 (high-x alloys widen),3.335,0.074
+Cd,0.05,3.18,3.21,"Tauc plot, direct gap (UV-Vis)",10.1039/c1ce05733b,nanoparticles (sonochemical),high,CrystEngComm 2012; DOI built from RSC article ID; verify; x=0.40 is far outside dilute range,2.941,-0.239
+Cd,0.15,3.09,3.21,"Tauc plot, direct gap (UV-Vis)",10.1039/c1ce05733b,nanoparticles (sonochemical),high,CrystEngComm 2012; DOI built from RSC article ID; verify; x=0.40 is far outside dilute range,2.874,-0.216
+Cd,0.4,2.92,3.21,"Tauc plot, direct gap (UV-Vis)",10.1039/c1ce05733b,nanoparticles (sonochemical),high,CrystEngComm 2012; DOI built from RSC article ID; verify; x=0.40 is far outside dilute range,2.928,0.008
+Ga,0.025,3.23,3.25,"Tauc plot, direct allowed",10.1039/d5na01093d,nanoparticles (sol-gel),medium,Nanoscale Adv 2026; undoped value taken from authors' earlier study,3.304,0.074
+Al,0.03,2.99,3.01,(alpha*h*nu)^2 extrapolation (direct/indirect not stated),10.1007/s13204-012-0067-y,nanoparticles (precipitation),high,Appl Nanosci 2013; gap DEcreases (carrier-driven widening not seen); units not stated,3.296,0.306
+Al,0.05,2.97,3.01,(alpha*h*nu)^2 extrapolation (direct/indirect not stated),10.1007/s13204-012-0067-y,nanoparticles (precipitation),high,Appl Nanosci 2013; gap DEcreases (carrier-driven widening not seen); units not stated,3.375,0.405
+Al,0.1,2.94,3.01,(alpha*h*nu)^2 extrapolation (direct/indirect not stated),10.1007/s13204-012-0067-y,nanoparticles (precipitation),high,Appl Nanosci 2013; gap DEcreases (carrier-driven widening not seen); units not stated,3.299,0.359

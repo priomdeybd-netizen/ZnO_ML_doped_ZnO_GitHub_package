@@ -1,0 +1,474 @@
+{
+  "config": {
+    "seed": 42,
+    "fast_mode": false,
+    "nonzero_only": true,
+    "feature_set": "extended",
+    "use_ion_features": false,
+    "alpha": 0.1,
+    "vis_max_ev": 3.1
+  },
+  "data": {
+    "n_raw": 4604,
+    "n_metals_removed": 2450,
+    "n_used": 2154,
+    "gap_mean": 2.0860167130919223,
+    "gap_sd": 1.4651319136262297,
+    "gap_min": 0.02,
+    "gap_max": 11.7
+  },
+  "features": {
+    "n_features": 144,
+    "set": "extended"
+  },
+  "cv_table": {
+    "Mean baseline": {
+      "MAE_mean": 1.0691,
+      "MAE_sd": 0.0455,
+      "RMSE_mean": 1.4477,
+      "RMSE_sd": 0.1052,
+      "R2_mean": -0.0067,
+      "R2_sd": 0.0097
+    },
+    "Ridge": {
+      "MAE_mean": 0.5671,
+      "MAE_sd": 0.0284,
+      "RMSE_mean": 0.795,
+      "RMSE_sd": 0.0537,
+      "R2_mean": 0.6934,
+      "R2_sd": 0.0407
+    },
+    "kNN": {
+      "MAE_mean": 0.4949,
+      "MAE_sd": 0.0226,
+      "RMSE_mean": 0.751,
+      "RMSE_sd": 0.0581,
+      "R2_mean": 0.7263,
+      "R2_sd": 0.0401
+    },
+    "Random Forest": {
+      "MAE_mean": 0.4258,
+      "MAE_sd": 0.0274,
+      "RMSE_mean": 0.6442,
+      "RMSE_sd": 0.0522,
+      "R2_mean": 0.7996,
+      "R2_sd": 0.022
+    },
+    "Extra Trees": {
+      "MAE_mean": 0.3981,
+      "MAE_sd": 0.0286,
+      "RMSE_mean": 0.6178,
+      "RMSE_sd": 0.0578,
+      "R2_mean": 0.8155,
+      "R2_sd": 0.0245
+    },
+    "XGBoost": {
+      "MAE_mean": 0.3925,
+      "MAE_sd": 0.023,
+      "RMSE_mean": 0.6016,
+      "RMSE_sd": 0.0475,
+      "R2_mean": 0.8248,
+      "R2_sd": 0.0223
+    }
+  },
+  "paired_test": {
+    "models": [
+      "XGBoost",
+      "Extra Trees"
+    ],
+    "p_value": 0.1688232421875
+  },
+  "selected_model": {
+    "name": "XGBoost",
+    "params": {
+      "m__colsample_bytree": 0.46293993830121294,
+      "m__learning_rate": 0.02463975755279057,
+      "m__max_depth": 8,
+      "m__min_child_weight": 3,
+      "m__n_estimators": 1175,
+      "m__reg_lambda": 1.524996572521356,
+      "m__subsample": 0.836965827544817
+    },
+    "inner_cv_mae": 0.3871885554886488
+  },
+  "test": {
+    "MAE": 0.4376498044138718,
+    "RMSE": 0.7257035769594933,
+    "R2": 0.7734681743307952,
+    "n": 431,
+    "ci95": {
+      "MAE": [
+        0.38452432295021416,
+        0.4982437982939339
+      ],
+      "RMSE": [
+        0.560610185248401,
+        0.9245220081372972
+      ],
+      "R2": [
+        0.6745758783332712,
+        0.8500701155322267
+      ]
+    },
+    "baseline_mae": 1.0934166248099615
+  },
+  "validation_hierarchy": {
+    "Random hold-out test": {
+      "n": 431,
+      "MAE": 0.4376,
+      "RMSE": 0.7257,
+      "R2": 0.7735
+    },
+    "Leave-chemical-system-out CV": {
+      "n": 1723,
+      "MAE": 0.4259,
+      "RMSE": 0.6228,
+      "R2": 0.8155
+    },
+    "Leave all Zn compounds out": {
+      "n": 120,
+      "MAE": 0.5571,
+      "RMSE": 0.729,
+      "R2": 0.5173
+    },
+    "Leave all oxides out": {
+      "n": 491,
+      "MAE": 1.0322,
+      "RMSE": 1.3016,
+      "R2": 0.1887
+    },
+    "Leave all Zn oxides out": {
+      "n": 29,
+      "MAE": 0.7209,
+      "RMSE": 0.9413,
+      "R2": 0.0241
+    }
+  },
+  "y_randomisation": {
+    "r2_values": [
+      -0.21232003858788784,
+      -0.2501014150601413,
+      -0.2582166976190321,
+      -0.2488845574332681,
+      -0.26509983139231763
+    ],
+    "mean": -0.2469245080185294
+  },
+  "ablation": {
+    "Magpie only": {
+      "n_features": 130,
+      "MAE": 0.3941941040740612,
+      "R2": 0.8189454240249798
+    },
+    "Magpie + stoichiometry + valence": {
+      "n_features": 144,
+      "MAE": 0.3871885554886488,
+      "R2": 0.8252738226166499
+    }
+  },
+  "top_features": {
+    "mode MeltingT": 0.2507728636264801,
+    "mode CovalentRadius": 0.15558870136737823,
+    "frac p valence electrons": 0.10344132035970688,
+    "avg_dev Electronegativity": 0.08133336156606674,
+    "mean CovalentRadius": 0.05515778809785843,
+    "mean GSbandgap": 0.052410174161195755,
+    "range Electronegativity": 0.05112534761428833,
+    "maximum Electronegativity": 0.04817378148436546,
+    "minimum MeltingT": 0.04631837457418442,
+    "mean Number": 0.04523402452468872,
+    "avg_dev NpValence": 0.04418863728642464,
+    "mean AtomicWeight": 0.04123881459236145,
+    "mode Electronegativity": 0.039162926375865936,
+    "mean Row": 0.03909185901284218,
+    "range Column": 0.038228437304496765
+  },
+  "conformal": {
+    "q_eV": 0.9276188468933104,
+    "target": 0.9,
+    "coverage_test": 0.888631090487239,
+    "coverage_test_Zn": 0.8571428571428571,
+    "n_calibration": 431,
+    "mae_cp_model_test": 0.45491591019033
+  },
+  "applicability_domain": {
+    "threshold": 9.644869915242873,
+    "share_test_in_domain": 0.9535962877030162,
+    "mae_in": 0.4303285076605143,
+    "mae_out": 0.5881024526953696
+  },
+  "screening": {
+    "zno_pred": 2.996622323989868,
+    "ranking": [
+      {
+        "dopant": "Cr",
+        "x": 0.1,
+        "formula": "Zn0.9Cr0.1O1",
+        "Eg_pred": 2.5899999141693115,
+        "Eg_lo": 1.6619999408721924,
+        "Eg_hi": 3.5179998874664307,
+        "dEg_vs_ZnO": -0.40700000524520874,
+        "in_domain": true
+      },
+      {
+        "dopant": "Fe",
+        "x": 0.1,
+        "formula": "Zn0.9Fe0.1O1",
+        "Eg_pred": 2.5999999046325684,
+        "Eg_lo": 1.6720000505447388,
+        "Eg_hi": 3.5269999504089355,
+        "dEg_vs_ZnO": -0.3970000147819519,
+        "in_domain": true
+      },
+      {
+        "dopant": "V",
+        "x": 0.02,
+        "formula": "V0.02Zn0.98O1",
+        "Eg_pred": 2.634999990463257,
+        "Eg_lo": 1.7079999446868896,
+        "Eg_hi": 3.562999963760376,
+        "dEg_vs_ZnO": -0.3610000014305115,
+        "in_domain": true
+      },
+      {
+        "dopant": "Mn",
+        "x": 0.1,
+        "formula": "Mn0.1Zn0.9O1",
+        "Eg_pred": 2.6519999504089355,
+        "Eg_lo": 1.725000023841858,
+        "Eg_hi": 3.5799999237060547,
+        "dEg_vs_ZnO": -0.3440000116825104,
+        "in_domain": true
+      },
+      {
+        "dopant": "Co",
+        "x": 0.1,
+        "formula": "Zn0.9Co0.1O1",
+        "Eg_pred": 2.7160000801086426,
+        "Eg_lo": 1.7890000343322754,
+        "Eg_hi": 3.6440000534057617,
+        "dEg_vs_ZnO": -0.2800000011920929,
+        "in_domain": true
+      },
+      {
+        "dopant": "Ni",
+        "x": 0.1,
+        "formula": "Zn0.9Ni0.1O1",
+        "Eg_pred": 2.7820000648498535,
+        "Eg_lo": 1.8539999723434448,
+        "Eg_hi": 3.7100000381469727,
+        "dEg_vs_ZnO": -0.2150000035762787,
+        "in_domain": true
+      },
+      {
+        "dopant": "Ti",
+        "x": 0.03,
+        "formula": "Ti0.03Zn0.97O1",
+        "Eg_pred": 2.8519999980926514,
+        "Eg_lo": 1.9240000247955322,
+        "Eg_hi": 3.7799999713897705,
+        "dEg_vs_ZnO": -0.14499999582767487,
+        "in_domain": true
+      },
+      {
+        "dopant": "Cu",
+        "x": 0.1,
+        "formula": "Zn0.9Cu0.1O1",
+        "Eg_pred": 2.9210000038146973,
+        "Eg_lo": 1.9930000305175781,
+        "Eg_hi": 3.8489999771118164,
+        "dEg_vs_ZnO": -0.07599999755620956,
+        "in_domain": true
+      }
+    ]
+  },
+  "control_check": [
+    {
+      "dopant": "Cd",
+      "predicted dEg at x=0.10 (eV)": -0.119,
+      "literature trend": "narrows",
+      "model agrees": true
+    },
+    {
+      "dopant": "Mg",
+      "predicted dEg at x=0.10 (eV)": 0.307,
+      "literature trend": "widens",
+      "model agrees": true
+    },
+    {
+      "dopant": "Al",
+      "predicted dEg at x=0.10 (eV)": 0.302,
+      "literature trend": "widens",
+      "model agrees": true
+    },
+    {
+      "dopant": "Ga",
+      "predicted dEg at x=0.10 (eV)": 0.165,
+      "literature trend": "widens",
+      "model agrees": true
+    }
+  ],
+  "delta_bootstrap": {
+    "n_models": 40,
+    "pairs_clear_95pct_x010": 4,
+    "pairs_total": 28,
+    "table": [
+      {
+        "x": 0.05,
+        "dopant": "Cr",
+        "dEg_mean": -0.297,
+        "dEg_90lo": -0.596,
+        "dEg_90hi": -0.1,
+        "P(narrower than ZnO)": 0.97,
+        "anchored_Eg_eV": NaN
+      },
+      {
+        "x": 0.05,
+        "dopant": "Fe",
+        "dEg_mean": -0.289,
+        "dEg_90lo": -0.634,
+        "dEg_90hi": -0.063,
+        "P(narrower than ZnO)": 0.97,
+        "anchored_Eg_eV": NaN
+      },
+      {
+        "x": 0.05,
+        "dopant": "V",
+        "dEg_mean": -0.287,
+        "dEg_90lo": -0.588,
+        "dEg_90hi": -0.065,
+        "P(narrower than ZnO)": 0.97,
+        "anchored_Eg_eV": NaN
+      },
+      {
+        "x": 0.05,
+        "dopant": "Co",
+        "dEg_mean": -0.186,
+        "dEg_90lo": -0.475,
+        "dEg_90hi": 0.035,
+        "P(narrower than ZnO)": 0.88,
+        "anchored_Eg_eV": NaN
+      },
+      {
+        "x": 0.05,
+        "dopant": "Mn",
+        "dEg_mean": -0.179,
+        "dEg_90lo": -0.458,
+        "dEg_90hi": 0.028,
+        "P(narrower than ZnO)": 0.85,
+        "anchored_Eg_eV": NaN
+      },
+      {
+        "x": 0.05,
+        "dopant": "Ni",
+        "dEg_mean": -0.13,
+        "dEg_90lo": -0.438,
+        "dEg_90hi": 0.11,
+        "P(narrower than ZnO)": 0.82,
+        "anchored_Eg_eV": NaN
+      },
+      {
+        "x": 0.05,
+        "dopant": "Cu",
+        "dEg_mean": -0.092,
+        "dEg_90lo": -0.274,
+        "dEg_90hi": 0.072,
+        "P(narrower than ZnO)": 0.82,
+        "anchored_Eg_eV": NaN
+      },
+      {
+        "x": 0.05,
+        "dopant": "Ti",
+        "dEg_mean": -0.085,
+        "dEg_90lo": -0.411,
+        "dEg_90hi": 0.247,
+        "P(narrower than ZnO)": 0.6,
+        "anchored_Eg_eV": NaN
+      },
+      {
+        "x": 0.1,
+        "dopant": "Fe",
+        "dEg_mean": -0.328,
+        "dEg_90lo": -0.631,
+        "dEg_90hi": -0.046,
+        "P(narrower than ZnO)": 1.0,
+        "anchored_Eg_eV": NaN
+      },
+      {
+        "x": 0.1,
+        "dopant": "Cr",
+        "dEg_mean": -0.272,
+        "dEg_90lo": -0.576,
+        "dEg_90hi": -0.054,
+        "P(narrower than ZnO)": 0.95,
+        "anchored_Eg_eV": NaN
+      },
+      {
+        "x": 0.1,
+        "dopant": "V",
+        "dEg_mean": -0.259,
+        "dEg_90lo": -0.541,
+        "dEg_90hi": 0.035,
+        "P(narrower than ZnO)": 0.93,
+        "anchored_Eg_eV": NaN
+      },
+      {
+        "x": 0.1,
+        "dopant": "Co",
+        "dEg_mean": -0.213,
+        "dEg_90lo": -0.537,
+        "dEg_90hi": 0.073,
+        "P(narrower than ZnO)": 0.88,
+        "anchored_Eg_eV": NaN
+      },
+      {
+        "x": 0.1,
+        "dopant": "Mn",
+        "dEg_mean": -0.193,
+        "dEg_90lo": -0.514,
+        "dEg_90hi": 0.031,
+        "P(narrower than ZnO)": 0.9,
+        "anchored_Eg_eV": NaN
+      },
+      {
+        "x": 0.1,
+        "dopant": "Cu",
+        "dEg_mean": -0.139,
+        "dEg_90lo": -0.336,
+        "dEg_90hi": 0.046,
+        "P(narrower than ZnO)": 0.88,
+        "anchored_Eg_eV": NaN
+      },
+      {
+        "x": 0.1,
+        "dopant": "Ni",
+        "dEg_mean": -0.135,
+        "dEg_90lo": -0.486,
+        "dEg_90hi": 0.104,
+        "P(narrower than ZnO)": 0.78,
+        "anchored_Eg_eV": NaN
+      },
+      {
+        "x": 0.1,
+        "dopant": "Ti",
+        "dEg_mean": -0.066,
+        "dEg_90lo": -0.397,
+        "dEg_90hi": 0.317,
+        "P(narrower than ZnO)": 0.57,
+        "anchored_Eg_eV": NaN
+      }
+    ]
+  },
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.18.1",
+    "sklearn": "1.6.1",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1",
+    "matminer": "0.10.1",
+    "pymatgen": "2026.10.24"
+  }
+}

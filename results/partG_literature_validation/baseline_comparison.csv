@@ -1,0 +1,7 @@
+predictor,MAE_eV
+Constant = mean of benchmark (oracle),0.148
+"Constant, leave-one-paper-out",0.156
+Constant = model prediction for pure ZnO,0.194
+Model after removing its mean bias (oracle),0.222
+Constant = accepted ZnO gap 3.37 eV,0.254
+Model as trained,0.324

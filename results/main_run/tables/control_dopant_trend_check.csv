@@ -1,0 +1,5 @@
+dopant,predicted dEg at x=0.10 (eV),literature trend,model agrees
+Cd,-0.119,narrows,True
+Mg,0.307,widens,True
+Al,0.302,widens,True
+Ga,0.165,widens,True

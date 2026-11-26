@@ -1,0 +1,31 @@
+,importance
+mode MeltingT,0.25077286
+mode CovalentRadius,0.1555887
+frac p valence electrons,0.10344132
+avg_dev Electronegativity,0.08133336
+mean CovalentRadius,0.055157788
+mean GSbandgap,0.052410174
+range Electronegativity,0.051125348
+maximum Electronegativity,0.04817378
+minimum MeltingT,0.046318375
+mean Number,0.045234025
+avg_dev NpValence,0.044188637
+mean AtomicWeight,0.041238815
+mode Electronegativity,0.039162926
+mean Row,0.03909186
+range Column,0.038228437
+minimum CovalentRadius,0.03818053
+frac s valence electrons,0.036012318
+avg_dev NpUnfilled,0.028892932
+avg_dev GSvolume_pa,0.02865196
+mean NdValence,0.027423125
+mean NUnfilled,0.024168106
+avg_dev NUnfilled,0.02401061
+minimum NValence,0.022193445
+maximum NpUnfilled,0.02191587
+maximum MeltingT,0.02177269
+minimum GSvolume_pa,0.021367807
+avg d valence electrons,0.02060287
+frac d valence electrons,0.020119535
+mean MeltingT,0.018422725
+avg_dev Row,0.017395558

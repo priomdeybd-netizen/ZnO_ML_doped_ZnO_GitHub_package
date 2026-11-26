@@ -1,0 +1,84 @@
+{
+  "overall": {
+    "n": 54,
+    "papers": 20,
+    "MAE": 0.3243468498300623,
+    "MAE_ci95_paper_bootstrap": [
+      0.22943198703810994,
+      0.4313380072658345
+    ],
+    "bias": -0.2637692985181455,
+    "spearman": 0.058681105255833046,
+    "inside_conformal": 1.0
+  },
+  "doping_effect": {
+    "n_dEg": 47,
+    "sign_accuracy": 0.6170212765957447,
+    "sign_accuracy_big": 0.8571428571428571,
+    "spearman_dEg": 0.06293747125199982,
+    "p_dEg": 0.6742838407115888,
+    "zno_pred": 2.996622323989868
+  },
+  "baselines_and_series": {
+    "baselines_MAE": {
+      "Constant = mean of benchmark (oracle)": 0.148,
+      "Constant, leave-one-paper-out": 0.156,
+      "Constant = model prediction for pure ZnO": 0.194,
+      "Model after removing its mean bias (oracle)": 0.222,
+      "Constant = accepted ZnO gap 3.37 eV": 0.254,
+      "Model as trained": 0.324
+    },
+    "effect": {
+      "n": 47,
+      "model_sign_accuracy": 0.6170212765957447,
+      "always_narrows_accuracy": 0.8297872340425532,
+      "always_narrows_accuracy_big": 0.9047619047619048,
+      "mean_dEg_exp": -0.09959574468085108,
+      "mean_dEg_pred": -0.10867376625537872
+    },
+    "series_direction": {
+      "correct": 6,
+      "total": 10
+    },
+    "undoped_spread": {
+      "n_papers": 16,
+      "min": 3.01,
+      "max": 3.456,
+      "sd": 0.11511211925770458
+    }
+  },
+  "sensitivity": [
+    {
+      "subset": "all rows",
+      "n": 54,
+      "papers": 20,
+      "MAE": 0.324,
+      "bias": -0.264,
+      "spearman": 0.06
+    },
+    {
+      "subset": "high-confidence only",
+      "n": 35,
+      "papers": 9,
+      "MAE": 0.326,
+      "bias": -0.243,
+      "spearman": -0.08
+    },
+    {
+      "subset": "dilute only (x <= 0.15)",
+      "n": 52,
+      "papers": 20,
+      "MAE": 0.336,
+      "bias": -0.275,
+      "spearman": 0.07
+    },
+    {
+      "subset": "without Ti-TiO2 composite",
+      "n": 48,
+      "papers": 19,
+      "MAE": 0.323,
+      "bias": -0.254,
+      "spearman": 0.04
+    }
+  ]
+}

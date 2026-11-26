@@ -1,0 +1,6 @@
+,n,MAE,RMSE,R2
+Random hold-out test,431,0.438,0.726,0.773
+Leave-chemical-system-out CV,1723,0.426,0.623,0.815
+Leave all Zn compounds out,120,0.557,0.729,0.517
+Leave all oxides out,491,1.032,1.302,0.189
+Leave all Zn oxides out,29,0.721,0.941,0.024

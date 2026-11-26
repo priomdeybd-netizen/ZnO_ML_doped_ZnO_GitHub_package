@@ -1,0 +1,11 @@
+# Versions of the reported Google Colab run (Python 3.13)
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.18.1
+scikit-learn==1.6.1
+xgboost==3.4.1
+shap==0.54.1
+matminer==0.10.1
+pymatgen==2026.10.24
+joblib
+matplotlib

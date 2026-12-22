@@ -1,0 +1,71 @@
+{
+ "final_model": {
+  "params": {
+   "n_estimators": 1175,
+   "max_depth": 8,
+   "learning_rate": 0.02463975755279057,
+   "subsample": 0.836965827544817,
+   "colsample_bytree": 0.46293993830121294,
+   "min_child_weight": 3,
+   "reg_lambda": 1.524996572521356
+  },
+  "train_MAE": 0.008848693034656505,
+  "train_R2": 0.9998710203637642,
+  "holdout_MAE": 0.4376498044138718,
+  "holdout_R2": 0.7734681743307952,
+  "n_train": 1723,
+  "n_test": 431
+ },
+ "H7": {
+  "LOPO_constant_MAE": 0.15577515932917285,
+  "final_model": {
+   "MAE": 0.18624937481350368,
+   "RMSE": 0.22917690405131702,
+   "bias": -0.036950935646339715,
+   "spearman": 0.08796446382404602,
+   "pred_ZnO": NaN
+  },
+  "mean_of_75pct_models_MAE": 0.23107994097250478,
+  "summary": [
+   {
+    "scheme": "75% subsample of training portion",
+    "n": 20,
+    "MAE_mean": 0.293,
+    "MAE_sd": 0.116,
+    "MAE_min": 0.189,
+    "MAE_max": 0.618,
+    "bias_mean": -0.19,
+    "spearman_mean": 0.03,
+    "spearman_sd": 0.082,
+    "predZnO_mean": 3.077,
+    "holdout_MAE_mean": 0.463
+   },
+   {
+    "scheme": "bootstrap of training portion",
+    "n": 20,
+    "MAE_mean": 0.368,
+    "MAE_sd": 0.14,
+    "MAE_min": 0.17,
+    "MAE_max": 0.664,
+    "bias_mean": -0.294,
+    "spearman_mean": 0.061,
+    "spearman_sd": 0.078,
+    "predZnO_mean": 2.948,
+    "holdout_MAE_mean": 0.478
+   },
+   {
+    "scheme": "full training portion, different XGBoost seed",
+    "n": 20,
+    "MAE_mean": 0.237,
+    "MAE_sd": 0.035,
+    "MAE_min": 0.197,
+    "MAE_max": 0.308,
+    "bias_mean": -0.167,
+    "spearman_mean": 0.032,
+    "spearman_sd": 0.065,
+    "predZnO_mean": 3.11,
+    "holdout_MAE_mean": 0.435
+   }
+  ]
+ }
+}

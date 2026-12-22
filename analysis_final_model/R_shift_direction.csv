@@ -1,0 +1,4 @@
+threshold_eV,n,narrow_published,widen_published,TP,FN,TN,FP,accuracy,majority_baseline,sensitivity_narrowing,specificity_widening,balanced_accuracy
+0.0,47,39,8,18,21,0,8,0.383,0.83,0.462,0.0,0.231
+0.05,21,19,2,12,7,0,2,0.571,0.905,0.632,0.0,0.316
+0.1,14,14,0,10,4,0,0,0.714,1.0,0.714,,0.714

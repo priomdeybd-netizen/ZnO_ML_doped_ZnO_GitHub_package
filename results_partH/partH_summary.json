@@ -1,0 +1,239 @@
+{
+ "final_model": {
+  "params": {
+   "n_estimators": 1175,
+   "max_depth": 8,
+   "learning_rate": 0.02463975755279057,
+   "subsample": 0.836965827544817,
+   "colsample_bytree": 0.46293993830121294,
+   "min_child_weight": 3,
+   "reg_lambda": 1.524996572521356
+  },
+  "train_MAE": 0.008848693034656505,
+  "train_R2": 0.9998710203637642,
+  "holdout_MAE": 0.4376498044138718,
+  "holdout_R2": 0.7734681743307952,
+  "n_train": 1723,
+  "n_test": 431
+ },
+ "H1_overlap": {
+  "n_benchmark": 54,
+  "exact_composition_matches": 0,
+  "rows_with_same_chemical_system_in_training": 0,
+  "median_nearest_distance_benchmark": 5.607815090267076,
+  "median_nearest_distance_train_to_train": 2.3526426660479114,
+  "share_benchmark_farther_than_95pct_of_train": 0.2037037037037037,
+  "pure_ZnO_in_training": false,
+  "n_Zn_O_compounds_in_training": 29,
+  "zinc_oxides_in_training": [
+   "Ba2V2ZnO8",
+   "Ba3Ta2ZnO9",
+   "BaZnSO",
+   "CaZnSO",
+   "Cs2Zn3(SeO3)4",
+   "CsZn2B3O7",
+   "KZn4(BO3)3",
+   "La2Zn(SeO)2",
+   "LaZnAsO",
+   "LiZn2GaO4",
+   "LiZnBO3",
+   "Na2Zn3(SeO3)4",
+   "Na3Zn(BO2)5",
+   "Rb2Zn3(SeO3)4",
+   "Rb3Zn(BO2)5",
+   "SrZnSO",
+   "V2Zn3TeO10",
+   "VZn2BiO6",
+   "YZnBiO4",
+   "Zn(Bi19O29)2",
+   "Zn2MoSeO7",
+   "Zn2TeMoO7",
+   "Zn3(BO3)2",
+   "Zn3.5Ga1Sn0.5O6",
+   "Zn4.5Ga1Sn0.5O7",
+   "Zn5.5Ga1Sn0.5O8",
+   "ZnB12(H5O12)2",
+   "ZnSb2MoO7",
+   "ZnSnO3"
+  ]
+ },
+ "H2_hyperparameter_sensitivity": [
+  {
+   "variant": "submitted model (depth 8, 1175 trees, lr 0.025, lambda 1.5)",
+   "train_MAE": 0.0061,
+   "val_MAE": 0.3872,
+   "val_MAE_sd": 0.0187,
+   "gap_val_minus_train": 0.3811
+  },
+  {
+   "variant": "depth 4",
+   "train_MAE": 0.1174,
+   "val_MAE": 0.3966,
+   "val_MAE_sd": 0.0197,
+   "gap_val_minus_train": 0.2792
+  },
+  {
+   "variant": "depth 6",
+   "train_MAE": 0.0275,
+   "val_MAE": 0.3856,
+   "val_MAE_sd": 0.0182,
+   "gap_val_minus_train": 0.3581
+  },
+  {
+   "variant": "depth 10",
+   "train_MAE": 0.0024,
+   "val_MAE": 0.3912,
+   "val_MAE_sd": 0.0189,
+   "gap_val_minus_train": 0.3888
+  },
+  {
+   "variant": "lambda 5",
+   "train_MAE": 0.0121,
+   "val_MAE": 0.3865,
+   "val_MAE_sd": 0.016,
+   "gap_val_minus_train": 0.3744
+  },
+  {
+   "variant": "lambda 20",
+   "train_MAE": 0.0346,
+   "val_MAE": 0.389,
+   "val_MAE_sd": 0.0192,
+   "gap_val_minus_train": 0.3544
+  },
+  {
+   "variant": "min_child_weight 8",
+   "train_MAE": 0.0224,
+   "val_MAE": 0.3858,
+   "val_MAE_sd": 0.0136,
+   "gap_val_minus_train": 0.3634
+  },
+  {
+   "variant": "lr 0.01",
+   "train_MAE": 0.0482,
+   "val_MAE": 0.3905,
+   "val_MAE_sd": 0.0218,
+   "gap_val_minus_train": 0.3423
+  },
+  {
+   "variant": "lr 0.1",
+   "train_MAE": 0.0007,
+   "val_MAE": 0.3957,
+   "val_MAE_sd": 0.0239,
+   "gap_val_minus_train": 0.395
+  },
+  {
+   "variant": "300 trees",
+   "train_MAE": 0.0916,
+   "val_MAE": 0.3992,
+   "val_MAE_sd": 0.0234,
+   "gap_val_minus_train": 0.3076
+  },
+  {
+   "variant": "600 trees",
+   "train_MAE": 0.0319,
+   "val_MAE": 0.3896,
+   "val_MAE_sd": 0.0201,
+   "gap_val_minus_train": 0.3577
+  },
+  {
+   "variant": "strong regularisation (depth 4, mcw 8, lambda 20, subsample 0.6)",
+   "train_MAE": 0.193,
+   "val_MAE": 0.4121,
+   "val_MAE_sd": 0.0225,
+   "gap_val_minus_train": 0.2191
+  }
+ ],
+ "H2_repeated_splits": {
+  "n": 20,
+  "MAE_mean": 0.38325632505606333,
+  "MAE_sd": 0.012227373209645067,
+  "MAE_min": 0.3588295425160025,
+  "MAE_max": 0.4047196708477844,
+  "R2_mean": 0.8314390878972235,
+  "R2_sd": 0.018014844852284228
+ },
+ "H2_nested_cv": {
+  "outer_MAE_mean": 0.3848281683486883,
+  "outer_MAE_sd": 0.026704030806433788,
+  "outer_R2_mean": 0.8273973254900389
+ },
+ "H3": [
+  {
+   "variant": "as submitted (no ZnO, no metals)",
+   "benchmark_MAE": 0.186,
+   "bias": -0.037,
+   "spearman": 0.088,
+   "pred_pure_ZnO": 3.12,
+   "holdout_semiconductor_MAE": 0.438
+  },
+  {
+   "variant": "ZnO added to training (3.37 eV, 1 copy)",
+   "benchmark_MAE": 0.188,
+   "bias": 0.028,
+   "spearman": 0.078,
+   "pred_pure_ZnO": 3.369,
+   "holdout_semiconductor_MAE": NaN
+  },
+  {
+   "variant": "ZnO added to training (3.37 eV, 10 copies)",
+   "benchmark_MAE": 0.189,
+   "bias": 0.027,
+   "spearman": 0.057,
+   "pred_pure_ZnO": 3.37,
+   "holdout_semiconductor_MAE": NaN
+  },
+  {
+   "variant": "metals (gap = 0) kept in training",
+   "benchmark_MAE": 1.947,
+   "bias": -1.947,
+   "spearman": 0.05,
+   "pred_pure_ZnO": 2.437,
+   "holdout_semiconductor_MAE": 0.562
+  }
+ ],
+ "H4_ensemble_vs_error": {
+  "mean_ensemble_SD_eV": 0.2198166698217392,
+  "mean_abs_error_of_ensemble_mean_eV": 0.23435151188461867,
+  "ratio_error_to_SD": 1.0661225651114927,
+  "coverage_of_published_value_by_ensemble_90pct_interval": 0.7962962962962963,
+  "spearman_SD_vs_abs_error": -0.01303751152167336,
+  "mean_signed_error_eV": -0.19665237571575023
+ },
+ "H6_concentration_sensitivity": [
+  {
+   "x_multiplier": 0.5,
+   "benchmark_MAE": 0.186,
+   "bias": -0.009,
+   "spearman": 0.056,
+   "mean_abs_change_in_prediction_vs_nominal": 0.032999999821186066
+  },
+  {
+   "x_multiplier": 0.75,
+   "benchmark_MAE": 0.182,
+   "bias": -0.026,
+   "spearman": 0.076,
+   "mean_abs_change_in_prediction_vs_nominal": 0.019999999552965164
+  },
+  {
+   "x_multiplier": 1.0,
+   "benchmark_MAE": 0.186,
+   "bias": -0.037,
+   "spearman": 0.088,
+   "mean_abs_change_in_prediction_vs_nominal": 0.0
+  },
+  {
+   "x_multiplier": 1.5,
+   "benchmark_MAE": 0.194,
+   "bias": -0.063,
+   "spearman": 0.064,
+   "mean_abs_change_in_prediction_vs_nominal": 0.029999999329447746
+  },
+  {
+   "x_multiplier": 2.0,
+   "benchmark_MAE": 0.195,
+   "bias": -0.07,
+   "spearman": 0.064,
+   "mean_abs_change_in_prediction_vs_nominal": 0.03999999910593033
+  }
+ ]
+}

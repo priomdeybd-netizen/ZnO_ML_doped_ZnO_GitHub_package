@@ -1,0 +1,60 @@
+{
+ "paired_MAE_model_minus_LOPO": {
+  "value": 0.030474840670827147,
+  "ci": [
+   0.001,
+   0.062
+  ]
+ },
+ "dopant_level": {
+  "n_dopants": 12,
+  "spearman": 0.22377622377622378,
+  "p": 0.4844516614553987,
+  "kendall": 0.1818181818181818,
+  "kendall_p": 0.459023957331249,
+  "spearman_ci_paper_bootstrap": [
+   -0.45,
+   0.66
+  ]
+ },
+ "within_paper_centred": {
+  "n": 46,
+  "spearman": 0.5287079864323158,
+  "p": 0.00015861460493733006
+ },
+ "variance_decomp": {
+  "published_gap": {
+   "total_var": 0.034885615912208505,
+   "within_paper_share": 0.2228903541080799
+  },
+  "model_error": {
+   "total_var": 0.05115984581961592,
+   "within_paper_share": 0.11631558705203067
+  }
+ },
+ "excluded_rows_for_shift": {
+  "n_with": 47,
+  "n_without": 7,
+  "MAE_with": 0.19054893617021273,
+  "MAE_without": 0.15738571428571438,
+  "bias_with": -0.0443148936170213,
+  "bias_without": 0.012528571428571349
+ },
+ "coverage_wilson_holdout": {
+  "k": 383,
+  "n": 431,
+  "cov": 0.888631090487239,
+  "ci": [
+   0.855,
+   0.915
+  ]
+ },
+ "coverage_wilson_benchmark": {
+  "k": 54,
+  "n": 54,
+  "ci": [
+   0.934,
+   1.0
+  ]
+ }
+}

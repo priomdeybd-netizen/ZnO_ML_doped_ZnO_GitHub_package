@@ -1,0 +1,7 @@
+predictor,MAE,MAE_lo_hi,RMSE,RMSE_lo_hi,bias,bias_lo_hi
+Model as trained,0.186,"(np.float64(0.129), np.float64(0.258))",0.229,"(np.float64(0.163), np.float64(0.299))",-0.037,"(np.float64(-0.158), np.float64(0.065))"
+Constant = benchmark mean (oracle),0.148,"(np.float64(0.104), np.float64(0.2))",0.187,"(np.float64(0.133), np.float64(0.235))",-0.0,"(np.float64(-0.088), np.float64(0.079))"
+"Constant, leave-one-paper-out",0.156,"(np.float64(0.109), np.float64(0.212))",0.198,"(np.float64(0.143), np.float64(0.252))",-0.001,"(np.float64(-0.097), np.float64(0.085))"
+Constant = model ZnO prediction (3.12),0.15,"(np.float64(0.107), np.float64(0.201))",0.188,"(np.float64(0.135), np.float64(0.241))",-0.019,"(np.float64(-0.11), np.float64(0.059))"
+Constant = accepted ZnO gap (3.37),0.254,"(np.float64(0.195), np.float64(0.314))",0.297,"(np.float64(0.234), np.float64(0.354))",0.231,"(np.float64(0.14), np.float64(0.307))"
+"Model, bias removed (oracle)",0.188,"(np.float64(0.138), np.float64(0.248))",0.226,"(np.float64(0.168), np.float64(0.286))",-0.0,"(np.float64(-0.111), np.float64(0.1))"

@@ -1,0 +1,5 @@
+variant,benchmark_MAE,bias,spearman,pred_pure_ZnO,holdout_semiconductor_MAE
+"as submitted (no ZnO, no metals)",0.186,-0.037,0.088,3.12,0.438
+"ZnO added to training (3.37 eV, 1 copy)",0.188,0.028,0.078,3.369,
+"ZnO added to training (3.37 eV, 10 copies)",0.189,0.027,0.057,3.37,
+metals (gap = 0) kept in training,1.947,-1.947,0.05,2.437,0.562
